@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Output & Data
+output/
+_distilled/
+*.srt
+*.txt
+*.mp4
+*.mp3
+*.wav
+*.mkv
+*.avi
+*.m4a
+*.pdf
+*.docx
+*.pptx
+*.xlsx
+
+# Large files
+*.zip
+*.tar.gz
+*.rar
+
+# Temp files
+nul
+*.log
+*.tmp
+test_page.png
+
+# Whisper models
+models/
+*.bin
+
+# Node
+node_modules/
+package-lock.json
